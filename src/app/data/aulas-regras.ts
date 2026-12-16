@@ -27,7 +27,7 @@ const QUADRO_COMPRAS = `
 
 export const AULAS_REGRAS: Aula[] = [
   {
-    id: 'principios', num: 4, area: 'regras', icone: '🌱', curto: 'Princípios', minutos: 7,
+    id: 'principios', num: 5, area: 'regras', icone: '🌱', curto: 'Princípios', minutos: 7,
     titulo: 'Princípios novos e regressividade',
     em30s: 'STJ coopera com o meio ambiente: Simplicidade, Transparência, Justiça, Cooperação e defesa do Meio ambiente. Valem para TODO o sistema tributário.',
     passos: [
@@ -57,7 +57,7 @@ export const AULAS_REGRAS: Aula[] = [
     ],
   },
   {
-    id: 'compras', num: 5, area: 'regras', icone: '🏛️', curto: 'Compras governamentais', minutos: 11, destaque: 'Favorita da banca',
+    id: 'compras', num: 6, area: 'regras', icone: '🏛️', curto: 'Compras governamentais', minutos: 11, destaque: 'Favorita da banca',
     titulo: 'Compras governamentais (art. 149-C)',
     em30s: 'Quando administração direta, autarquia ou fundação pública compra, zera a alíquota dos outros entes e tudo vai para o comprador.',
     passos: [
@@ -86,7 +86,7 @@ export const AULAS_REGRAS: Aula[] = [
     ],
   },
   {
-    id: 'ibs', num: 6, area: 'regras', icone: '🧾', curto: 'IBS: base e alíquota', minutos: 12,
+    id: 'ibs', num: 7, area: 'regras', icone: '🧾', curto: 'IBS: base e alíquota', minutos: 12,
     titulo: 'IBS: o que alcança e quanto cobra',
     em30s: 'Base ampla (bens, direitos e serviços), incide na importação, não na exportação; alíquota de cada ente, somada pelo DESTINO.',
     passos: [
@@ -140,7 +140,7 @@ export const AULAS_REGRAS: Aula[] = [
     ],
   },
   {
-    id: 'credito', num: 7, area: 'regras', icone: '🔁', curto: 'Crédito', minutos: 11, destaque: 'Muito cobrado',
+    id: 'credito', num: 8, area: 'regras', icone: '🔁', curto: 'Crédito', minutos: 11, destaque: 'Muito cobrado',
     titulo: 'Não cumulatividade e crédito',
     em30s: 'Crédito é a regra (financeiro, até uso e consumo); só fica de fora o uso pessoal. Lei complementar pode exigir que o imposto tenha sido pago.',
     passos: [

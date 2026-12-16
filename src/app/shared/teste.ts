@@ -5,7 +5,7 @@ import { ItemTeste } from '../data';
   selector: 'app-teste',
   template: `
     <section class="cartao">
-      <span class="chip">⚡ Teste rápido</span>
+      <span class="chip">⚡ Teste rápido</span> <span class="chip">✍️ Reforço criado pelo Claude</span>
       <h2>Certo ou errado?</h2>
       <p class="suave mini">Responda de cabeça, sem voltar. Errar aqui é parte do estudo.</p>
       @for (it of itens(); track it.texto; let i = $index) {

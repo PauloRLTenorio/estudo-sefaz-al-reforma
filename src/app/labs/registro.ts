@@ -1,5 +1,6 @@
 import { Type } from '@angular/core';
 import { LabDireito, LabFndr, LabIdentidade, LabTarefas, LabVotacao } from './gestao';
+import { LabQuadro } from './quadro';
 import { LabCadeia, LabCompras, LabDestino, LabPessoal, LabRegimes, LabRegressivo } from './regras';
 import { LabCompensa, LabCota, LabFederativa, LabLinha } from './transicao';
 
@@ -15,6 +16,7 @@ export interface Lab {
 }
 
 export const LABS: Lab[] = [
+  { id: 'quadro', aula: 'quadro', icone: '🖍️', titulo: 'O quadro, rabisco por rabisco', faca: 'Avance ou aperte Reproduzir.', observe: 'O trecho ampliado e o que significa cada marca.', comp: LabQuadro, nova: true },
   { id: 'compensa', aula: 'teste2026', icone: '🧾', titulo: 'Para onde vai o que foi pago em 2026', faca: 'Mexa nos valores e ligue a dispensa.', observe: 'A ordem: PIS/Cofins, outro federal, ressarcimento.', comp: LabCompensa },
   { id: 'linha', aula: 'cronograma', icone: '🗓️', titulo: 'Linha do tempo dos tributos', faca: 'Arraste o ano ou aperte Reproduzir.', observe: 'Quem some em 2027 e como o ICMS desce.', comp: LabLinha },
   { id: 'federativa', aula: 'federativa', icone: '💰', titulo: 'R$ 100 de IBS, ano a ano', faca: 'Arraste de 2029 a 2078.', observe: 'O salto para 90 em 2033 e a descida lenta.', comp: LabFederativa },

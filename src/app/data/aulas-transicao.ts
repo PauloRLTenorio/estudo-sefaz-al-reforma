@@ -2,7 +2,35 @@ import { Aula } from './types';
 
 export const AULAS_TRANSICAO: Aula[] = [
   {
-    id: 'teste2026', num: 1, area: 'transicao', icone: '🧪', curto: '2026, o teste', minutos: 8, destaque: 'Cai em data e prazo',
+    id: 'quadro', num: 1, area: 'transicao', icone: '🖍️', curto: 'O quadro da transição', minutos: 7, destaque: 'Comece aqui',
+    titulo: 'O quadro da transição, rabisco por rabisco',
+    em30s: '2026 testa 1%. 2027 tira PIS e Cofins e traz CBS e Seletivo. 2029 a 2032 o ICMS e o ISS descem. 2033 acabaram.',
+    passos: [
+      { tipo: 'texto', titulo: 'O quadro completo', html: `
+        <a href="quadro-transicao.jpg" target="_blank" rel="noopener"><img src="quadro-transicao.jpg" width="1062" height="650" alt="Quadro da transição dos tributos de 2024 a 2033, com anotações em vermelho" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--linha)"></a>
+        <p class="mini">Toque na imagem para abrir grande e ampliar com os dedos.</p>
+        <div class="grade">
+          <div><b>Transição dos tributos</b>Uns são extintos e outros criados. É este quadro. Está no ADCT.</div>
+          <div><b>Transição federativa</b>Como o dinheiro do IBS é repartido entre os entes. Vem depois.</div>
+        </div>
+        <p>A banca cobra cada vez mais essa parte: são datas para memorizar, e estamos vivendo a transição.</p>` },
+      { tipo: 'lab', lab: 'quadro' },
+      { tipo: 'teste', titulo: 'Olhe o quadro e responda', itens: [
+        { texto: 'Em 2027 o IPI é extinto.', certo: false, porque: 'a alíquota vai a zero; ele segue para proteger a Zona Franca de Manaus.' },
+        { texto: 'Em 2027 também é extinto o IOF sobre seguros.', certo: true, porque: 'junto com PIS e Cofins.' },
+        { texto: 'Em 2028 o ICMS já é cobrado a 90% da alíquota.', certo: false, porque: 'a redução só começa em 2029.' },
+        { texto: 'Em 2027 e 2028 o IBS de teste é descontado da alíquota da CBS.', certo: true, porque: 'a CBS é reduzida em 0,1 ponto.' },
+      ] },
+      { tipo: 'resumo', itens: ['2026: CBS 0,9% + IBS 0,1% estadual; o resto não muda.', '2027: saem PIS, Cofins e IOF-Seguros; IPI zerado; CBS plena (menos 0,1) e Seletivo.', '2027-2028: IBS 0,05% + 0,05%.', '2029-2032: ICMS e ISS a 90, 80, 70 e 60%.', '2033: extintos.'] },
+    ],
+    pegadinhas: ['IPI "extinto" (é zerado).', 'Esquecer o IOF sobre seguros em 2027.', 'Começar a redução do ICMS antes de 2029.'],
+    cartoes: [
+      ['Além de PIS e Cofins, o que sai em 2027?', 'O IOF sobre seguros.'],
+      ['Em que ano o ICMS e o ISS começam a cair?', '2029.'],
+    ],
+  },
+  {
+    id: 'teste2026', num: 2, area: 'transicao', icone: '🧪', curto: '2026, o teste', minutos: 8, destaque: 'Cai em data e prazo',
     titulo: '2026: o ano de teste',
     em30s: 'Só se testa o 1%: CBS 0,9% e IBS 0,1% (só estadual). Nada mais muda. O que for pago se compensa com tributo federal.',
     passos: [
@@ -40,7 +68,7 @@ export const AULAS_TRANSICAO: Aula[] = [
     ],
   },
   {
-    id: 'cronograma', num: 2, area: 'transicao', icone: '🗓️', curto: '2027 a 2033', minutos: 10, destaque: 'Arraste o ano',
+    id: 'cronograma', num: 3, area: 'transicao', icone: '🗓️', curto: '2027 a 2033', minutos: 10, destaque: 'Arraste o ano',
     titulo: 'A linha do tempo até 2033',
     em30s: '2027: saem PIS e Cofins, entram CBS cheia e Imposto Seletivo. 2029 a 2032: ICMS e ISS caem 90, 80, 70, 60. 2033: acabaram.',
     passos: [
@@ -79,7 +107,7 @@ export const AULAS_TRANSICAO: Aula[] = [
     ],
   },
   {
-    id: 'federativa', num: 3, area: 'transicao', icone: '💰', curto: 'Transição federativa', minutos: 14, destaque: 'Cai percentual',
+    id: 'federativa', num: 4, area: 'transicao', icone: '💰', curto: 'Transição federativa', minutos: 14, destaque: 'Cai percentual',
     titulo: 'Transição federativa: quem fica com o dinheiro',
     em30s: 'O IBS todo vai para o Comitê Gestor. Ele retém 80% (90% em 2033) para repartir pela média histórica e vai soltando até 2078.',
     passos: [

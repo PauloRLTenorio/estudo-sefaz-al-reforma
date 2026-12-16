@@ -17,7 +17,7 @@ function cadeiras() {
 
 export const AULAS_GESTAO: Aula[] = [
   {
-    id: 'comite', num: 8, area: 'gestao', icone: '🏢', curto: 'Quem faz o quê', minutos: 9, destaque: 'Quadro que sempre cai',
+    id: 'comite', num: 9, area: 'gestao', icone: '🏢', curto: 'Quem faz o quê', minutos: 9, destaque: 'Quadro que sempre cai',
     titulo: 'Comitê Gestor: o que é e o que faz',
     em30s: 'Entidade pública sob regime especial. Ele regulamenta, arrecada, distribui e julga; fiscalizar, lançar e cobrar continuam com Estados e Municípios.',
     passos: [
@@ -50,7 +50,7 @@ export const AULAS_GESTAO: Aula[] = [
     ],
   },
   {
-    id: 'conselho', num: 9, area: 'gestao', icone: '🗳️', curto: 'Conselho e controle', minutos: 9,
+    id: 'conselho', num: 10, area: 'gestao', icone: '🗳️', curto: 'Conselho e controle', minutos: 9,
     titulo: 'Quem manda no Comitê Gestor',
     em30s: '54 cadeiras (27 + 27). Decide por maioria absoluta nos dois lados, e os Estados precisam somar mais de 50% da população. Controle externo: tribunais de contas locais.',
     passos: [
@@ -82,7 +82,7 @@ export const AULAS_GESTAO: Aula[] = [
     ],
   },
   {
-    id: 'identidade', num: 10, area: 'gestao', icone: '👯', curto: 'IBS x CBS', minutos: 8,
+    id: 'identidade', num: 11, area: 'gestao', icone: '👯', curto: 'IBS x CBS', minutos: 8,
     titulo: 'IBS e CBS: quase gêmeos (art. 149-B)',
     em30s: 'Mesmas regras de incidência, imunidade, crédito e regimes, na mesma lei complementar. Alíquota, lançamento, cobrança e penalidade podem ser diferentes.',
     passos: [
@@ -110,7 +110,7 @@ export const AULAS_GESTAO: Aula[] = [
     ],
   },
   {
-    id: 'fndr', num: 11, area: 'gestao', icone: '🏗️', curto: 'FNDR', minutos: 7,
+    id: 'fndr', num: 12, area: 'gestao', icone: '🏗️', curto: 'FNDR', minutos: 7,
     titulo: 'Fundo Nacional de Desenvolvimento Regional',
     em30s: 'Dinheiro da União para os Estados e DF (não para Municípios), repartido 30% por população e 70% pelo FPE.',
     passos: [
@@ -138,7 +138,7 @@ export const AULAS_GESTAO: Aula[] = [
     ],
   },
   {
-    id: 'compensacao', num: 12, area: 'gestao', icone: '🤝', curto: 'Compensação', minutos: 8, destaque: 'Boa para cair',
+    id: 'compensacao', num: 13, area: 'gestao', icone: '🤝', curto: 'Compensação', minutos: 8, destaque: 'Boa para cair',
     titulo: 'Fundo de Compensação de Benefícios Fiscais',
     em30s: 'Quem tinha benefício de ICMS oneroso (prazo certo + condição), concedido até 31/05/2023, é compensado de 2029 a 2032 com dinheiro da União.',
     passos: [
