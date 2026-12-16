@@ -1,0 +1,1 @@
+function a(r,n=Math.random){let t=[...r];for(let o=t.length-1;o>0;o--){let e=Math.floor(n()*(o+1));[t[o],t[e]]=[t[e],t[o]]}return t}var i=(r,n=2)=>r.toLocaleString("pt-BR",{maximumFractionDigits:n,minimumFractionDigits:0});function m(r){let n=Math.floor(r/60),t=r%60;return`${n}:${String(t).padStart(2,"0")}`}export{a,i as b,m as c};
